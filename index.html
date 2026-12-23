@@ -128,6 +128,14 @@
         .contact-grid{grid-template-columns:1fr !important}
         .instagram-grid{grid-template-columns:repeat(2,1fr) !important}
         .cta-section h2{font-size:28px !important}
+        section{padding-top:64px !important;padding-bottom:64px !important}
+        h2.font-heading{font-size:26px !important}
+        .etica-grid{grid-template-columns:1fr !important}
+        .mudanca-row{grid-template-columns:1fr !important}
+        .mudanca-row>div{border-left:none !important;padding:16px 18px !important}
+        .mudanca-row>div+div{border-top:1px solid #EAE0D4}
+        .slide-card{aspect-ratio:auto !important;min-height:280px}
+        .hero-content-grid,.about-section-grid{gap:32px !important}
       }
       @media(max-width:480px){
         .hero-bg h1{font-size:28px !important}
@@ -139,6 +147,14 @@
         .instagram-grid{grid-template-columns:1fr !important}
         .cta-section{padding:60px 16px !important}
         .cta-section h2{font-size:24px !important}
+        section{padding-top:52px !important;padding-bottom:52px !important}
+        h2.font-heading{font-size:22px !important}
+        .whatsapp-btn{padding:14px 22px !important;font-size:15px !important}
+        .slide-card{min-height:240px;padding:26px 20px !important}
+        .slide-card h3{font-size:19px !important}
+        .mudanca-row>div{font-size:14px !important}
+        .faq-answer{font-size:14px !important}
+        .stat-label{font-size:12px !important}
       }
     </style>
     <script type="application/ld+json">
@@ -352,23 +368,23 @@
           <h2 class="font-heading" style="font-size:40px;margin-top:12px">O que buscamos construir na terapia</h2>
         </div>
         <div style="background:#fff;border-radius:20px;border:1px solid #EAE0D4;overflow:hidden" class="animate-on-scroll">
-          <div style="display:grid;grid-template-columns:1fr 1fr;background:var(--dark)">
+          <div class="mudanca-row" style="display:grid;grid-template-columns:1fr 1fr;background:var(--dark)">
             <div style="padding:18px 24px;color:#F5EDE3;font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase">Hoje</div>
             <div style="padding:18px 24px;color:#F5EDE3;font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;border-left:1px solid rgba(255,255,255,.1)">O que buscamos</div>
           </div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #EAE0D4">
+          <div class="mudanca-row" style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #EAE0D4">
             <div style="padding:22px 24px;color:#825C3F;font-size:15px;line-height:1.6">Comer um doce e achar que estragou tudo.</div>
             <div style="padding:22px 24px;color:#2D241C;font-size:15px;line-height:1.6;border-left:1px solid #EAE0D4;background:rgba(37,211,102,.04)"><strong>Comer algo de que gosta e continuar se cuidando na próxima refeição.</strong></div>
           </div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #EAE0D4">
+          <div class="mudanca-row" style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #EAE0D4">
             <div style="padding:22px 24px;color:#825C3F;font-size:15px;line-height:1.6">Recorrer sempre à comida para relaxar.</div>
             <div style="padding:22px 24px;color:#2D241C;font-size:15px;line-height:1.6;border-left:1px solid #EAE0D4;background:rgba(37,211,102,.04)"><strong>Ter outras maneiras de descansar depois de um dia difícil.</strong></div>
           </div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #EAE0D4">
+          <div class="mudanca-row" style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #EAE0D4">
             <div style="padding:22px 24px;color:#825C3F;font-size:15px;line-height:1.6">Escolher a roupa que mais esconde o corpo.</div>
             <div style="padding:22px 24px;color:#2D241C;font-size:15px;line-height:1.6;border-left:1px solid #EAE0D4;background:rgba(37,211,102,.04)"><strong>Escolher uma roupa porque gostou dela.</strong></div>
           </div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #EAE0D4">
+          <div class="mudanca-row" style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #EAE0D4">
             <div style="padding:22px 24px;color:#825C3F;font-size:15px;line-height:1.6">Emagrecer e viver com medo de engordar.</div>
             <div style="padding:22px 24px;color:#2D241C;font-size:15px;line-height:1.6;border-left:1px solid #EAE0D4;background:rgba(37,211,102,.04)"><strong>Aproveitar o que conquistou, com mais segurança para lidar com os dias difíceis.</strong></div>
           </div>
@@ -443,7 +459,7 @@
           <h2 class="font-heading" style="font-size:40px;margin-top:12px">Um espaço seguro para falar sobre o que você sente</h2>
           <p style="color:#825C3F;font-size:16px;margin-top:12px;max-width:700px;margin-left:auto;margin-right:auto">O atendimento segue o Código de Ética Profissional do Psicólogo.</p>
         </div>
-        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
+        <div class="etica-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
           <div class="card-hover animate-on-scroll" style="background:#fff;border-radius:16px;padding:32px;border:1px solid #EAE0D4;text-align:center">
             <div style="width:64px;height:64px;background:rgba(130,92,63,.1);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
             <h3 style="font-size:18px;margin-bottom:12px;font-weight:600">Sigilo</h3>
