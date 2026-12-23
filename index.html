@@ -96,7 +96,6 @@
       .carousel-dot.active{background:var(--primary);width:28px;border-radius:5px}
       .slide-card{width:100%;aspect-ratio:16/10;display:flex;flex-direction:column;justify-content:center;padding:56px 64px;background:linear-gradient(135deg,#F9F2EC 0%,#F3EADF 55%,#EBDFD1 100%);position:relative;overflow:hidden}
       .slide-card::before{content:'';position:absolute;top:-30%;right:-10%;width:400px;height:400px;background:radial-gradient(circle,rgba(130,92,63,.14) 0%,transparent 70%);border-radius:50%}
-      .slide-card .slide-index{position:relative;font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#825C3F;margin-bottom:16px}
       .slide-card h3{position:relative;font-family:'Playfair Display',serif;font-size:30px;line-height:1.25;color:#2D241C;margin-bottom:16px;max-width:640px}
       .slide-card p{position:relative;color:#825C3F;font-size:16px;line-height:1.7;max-width:640px}
       @media(max-width:768px){
@@ -414,13 +413,13 @@
         </div>
         <div class="carousel-wrapper animate-on-scroll">
           <div class="carousel-track" id="carouselTrack">
-            <div class="carousel-slide"><div class="slide-card"><span class="slide-index">Slide 1 de 7</span><h3>Por que saber o que fazer não tem sido suficiente?</h3><p>Você já recebeu muitas orientações sobre emagrecimento. Só que, quando aparece um dia difícil, uma viagem ou um imprevisto, é difícil continuar. É para esse momento que vamos olhar.</p></div></div>
-            <div class="carousel-slide"><div class="slide-card"><span class="slide-index">Slide 2 de 7</span><h3>Primeiro, entendemos a sua história</h3><p>Quais tratamentos você já fez, em que momentos voltou a engordar e o que costuma acontecer antes de você desistir.</p></div></div>
-            <div class="carousel-slide"><div class="slide-card"><span class="slide-index">Slide 3 de 7</span><h3>Depois, identificamos o que se repete</h3><p>Percebemos os pensamentos, as emoções e as situações que te levam a comer sem fome, a compensar ou a chutar o balde.</p></div></div>
-            <div class="carousel-slide"><div class="slide-card"><span class="slide-index">Slide 4 de 7</span><h3>Aprendemos a responder aos pensamentos</h3><p>"Já estraguei tudo mesmo" parece verdade na hora. Na terapia, você aprende a questionar esse pensamento antes de agir de acordo com ele.</p></div></div>
-            <div class="carousel-slide"><div class="slide-card"><span class="slide-index">Slide 5 de 7</span><h3>Desenvolvemos outras formas de lidar com as emoções</h3><p>A comida pode continuar sendo um prazer, sem precisar ser a única maneira de aliviar o cansaço, a ansiedade ou a frustração.</p></div></div>
-            <div class="carousel-slide"><div class="slide-card"><span class="slide-index">Slide 6 de 7</span><h3>Construímos hábitos para a vida que você tem hoje</h3><p>De que adianta um planejamento maravilhoso se você precisa ter outra vida para conseguir segui-lo? Vamos partir da sua rotina real.</p></div></div>
-            <div class="carousel-slide"><div class="slide-card"><span class="slide-index">Slide 7 de 7</span><h3>E nos preparamos para os dias difíceis</h3><p>Eles irão acontecer. Trabalhamos para que uma semana ruim não precise virar mais um recomeço.</p></div></div>
+            <div class="carousel-slide"><div class="slide-card"><h3>Por que saber o que fazer não tem sido suficiente?</h3><p>Você já recebeu muitas orientações sobre emagrecimento. Só que, quando aparece um dia difícil, uma viagem ou um imprevisto, é difícil continuar. É para esse momento que vamos olhar.</p></div></div>
+            <div class="carousel-slide"><div class="slide-card"><h3>Primeiro, entendemos a sua história</h3><p>Quais tratamentos você já fez, em que momentos voltou a engordar e o que costuma acontecer antes de você desistir.</p></div></div>
+            <div class="carousel-slide"><div class="slide-card"><h3>Depois, identificamos o que se repete</h3><p>Percebemos os pensamentos, as emoções e as situações que te levam a comer sem fome, a compensar ou a chutar o balde.</p></div></div>
+            <div class="carousel-slide"><div class="slide-card"><h3>Aprendemos a responder aos pensamentos</h3><p>"Já estraguei tudo mesmo" parece verdade na hora. Na terapia, você aprende a questionar esse pensamento antes de agir de acordo com ele.</p></div></div>
+            <div class="carousel-slide"><div class="slide-card"><h3>Desenvolvemos outras formas de lidar com as emoções</h3><p>A comida pode continuar sendo um prazer, sem precisar ser a única maneira de aliviar o cansaço, a ansiedade ou a frustração.</p></div></div>
+            <div class="carousel-slide"><div class="slide-card"><h3>Construímos hábitos para a vida que você tem hoje</h3><p>De que adianta um planejamento maravilhoso se você precisa ter outra vida para conseguir segui-lo? Vamos partir da sua rotina real.</p></div></div>
+            <div class="carousel-slide"><div class="slide-card"><h3>E nos preparamos para os dias difíceis</h3><p>Eles irão acontecer. Trabalhamos para que uma semana ruim não precise virar mais um recomeço.</p></div></div>
           </div>
           <button class="carousel-btn prev" onclick="moveCarousel(-1)">&#10094;</button>
           <button class="carousel-btn next" onclick="moveCarousel(1)">&#10095;</button>
@@ -471,37 +470,13 @@
           <h2 class="font-heading" style="font-size:40px;margin-top:12px">Continue essa conversa comigo no Instagram</h2>
           <p style="color:#825C3F;font-size:16px;margin-top:12px;max-width:700px;margin-left:auto;margin-right:auto">Lá eu falo sobre efeito sanfona, relação com a comida, hábitos e também mostro um pouco da minha rotina, porque eu sou psicóloga, mas também sou humana.</p>
         </div>
-        <div class="instagram-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:40px">
-          <a href="https://www.instagram.com/emelinediaspsi?igsi=aHF4dDZ1azF5Nnp3" target="_blank" class="instagram-card animate-on-scroll" style="background:linear-gradient(135deg,#833AB4,#FD1D1D,#F77737)">
+        <div class="instagram-grid" style="display:flex;justify-content:center;margin-bottom:40px">
+          <a href="https://www.instagram.com/emelinediaspsi?igsi=aHF4dDZ1azF5Nnp3" target="_blank" class="instagram-card animate-on-scroll" style="background:linear-gradient(135deg,#833AB4,#FD1D1D,#F77737);width:100%;max-width:320px">
             <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
               <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" style="opacity:.9"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
             </div>
             <div class="instagram-card-content">
               <p style="color:#fff;font-size:13px;font-weight:500">@emelinediaspsi</p>
-            </div>
-          </a>
-          <a href="https://www.instagram.com/emelinediaspsi?igsi=aHF4dDZ1azF5Nnp3" target="_blank" class="instagram-card animate-on-scroll" style="background:linear-gradient(135deg,#405DE6,#5B51D8,#833AB4)">
-            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" style="opacity:.9"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </div>
-            <div class="instagram-card-content">
-              <p style="color:#fff;font-size:13px;font-weight:500">Efeito sanfona</p>
-            </div>
-          </a>
-          <a href="https://www.instagram.com/emelinediaspsi?igsi=aHF4dDZ1azF5Nnp3" target="_blank" class="instagram-card animate-on-scroll" style="background:linear-gradient(135deg,#F77737,#FD1D1D,#E1306C)">
-            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" style="opacity:.9"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </div>
-            <div class="instagram-card-content">
-              <p style="color:#fff;font-size:13px;font-weight:500">Comer emocional</p>
-            </div>
-          </a>
-          <a href="https://www.instagram.com/emelinediaspsi?igsi=aHF4dDZ1azF5Nnp3" target="_blank" class="instagram-card animate-on-scroll" style="background:linear-gradient(135deg,#E1306C,#C13584,#833AB4)">
-            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" style="opacity:.9"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </div>
-            <div class="instagram-card-content">
-              <p style="color:#fff;font-size:13px;font-weight:500">Hábitos</p>
             </div>
           </a>
         </div>
