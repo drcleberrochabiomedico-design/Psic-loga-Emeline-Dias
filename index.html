@@ -17,9 +17,9 @@
       html{scroll-behavior:smooth}
       body{font-family:'Inter',sans-serif;color:#2D241C;overflow-x:hidden}
       .font-heading{font-family:'Playfair Display',serif}
-      :root{--primary:#6E5C4E;--primary-dark:#5A4A3D;--accent:#25D366;--dark:#3B2F26;--dark-card:#4A3C31;--light:#FBF6F0;--white:#FFFFFF;--text-muted:#C4B3A1;--text-body:#5C4F44}
+      :root{--primary:#825C3F;--primary-dark:#755237;--accent:#25D366;--dark:#825C3F;--dark-card:#6F4E35;--light:#FBF6F0;--white:#FFFFFF;--text-muted:#F5EDE3;--text-body:#825C3F}
       .hero-bg{background:linear-gradient(135deg,#F9F2EC 0%,#F5EDE4 50%,#EFE4D8 100%);position:relative;overflow:hidden}
-      .hero-bg::before{content:'';position:absolute;top:-50%;right:-20%;width:600px;height:600px;background:radial-gradient(circle,rgba(110,92,78,.15) 0%,transparent 70%);border-radius:50%}
+      .hero-bg::before{content:'';position:absolute;top:-50%;right:-20%;width:600px;height:600px;background:radial-gradient(circle,rgba(130,92,63,.15) 0%,transparent 70%);border-radius:50%}
       .hero-bg::after{content:'';position:absolute;bottom:-30%;left:-10%;width:400px;height:400px;background:radial-gradient(circle,rgba(37,211,102,.08) 0%,transparent 70%);border-radius:50%}
       .whatsapp-btn{background-color:var(--accent);color:#fff;padding:14px 28px;border-radius:12px;text-decoration:none;font-weight:600;font-size:16px;display:inline-flex;align-items:center;gap:10px;transition:all .3s ease;box-shadow:0 4px 15px rgba(37,211,102,.3)}
       .whatsapp-btn:hover{background-color:#1EBE57;transform:translateY(-2px);box-shadow:0 6px 20px rgba(37,211,102,.4)}
@@ -37,19 +37,19 @@
       .social-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;transition:all .3s ease;text-decoration:none}
       .social-icon:hover{transform:translateY(-2px)}
       .testimonial-card{position:relative}
-      .testimonial-card::before{content:'\201C';position:absolute;top:12px;right:20px;font-size:60px;color:rgba(110,92,78,.15);font-family:'Playfair Display',serif;line-height:1}
+      .testimonial-card::before{content:'\201C';position:absolute;top:12px;right:20px;font-size:60px;color:rgba(130,92,63,.15);font-family:'Playfair Display',serif;line-height:1}
       @keyframes pulse-green{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.4)}50%{box-shadow:0 0 0 12px rgba(37,211,102,0)}}
       .whatsapp-float{animation:pulse-green 2s infinite}
       section{scroll-margin-top:80px}
       .faq-item{border-bottom:1px solid #EAE0D4;padding:20px 0;cursor:pointer}
       .faq-item:last-child{border-bottom:none}
-      .faq-answer{display:none;padding:12px 0 0;color:#5C4F44;font-size:15px;line-height:1.7}
+      .faq-answer{display:none;padding:12px 0 0;color:#825C3F;font-size:15px;line-height:1.7}
       .faq-item.active .faq-answer{display:block}
       .faq-item.active .faq-icon{transform:rotate(45deg)}
       .faq-icon{transition:transform .3s ease;font-size:24px;color:var(--primary)}
       .stat-card{text-align:center;padding:32px 20px;background:white;border-radius:16px;border:1px solid #EAE0D4}
       .stat-number{font-family:'Playfair Display',serif;font-size:42px;font-weight:700;color:var(--primary);line-height:1}
-      .stat-label{color:#5C4F44;font-size:14px;margin-top:8px}
+      .stat-label{color:#825C3F;font-size:14px;margin-top:8px}
       @keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
       @keyframes slideInLeft{from{opacity:0;transform:translateX(-30px)}to{opacity:1;transform:translateX(0)}}
       @keyframes slideInRight{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:translateX(0)}}
@@ -60,7 +60,7 @@
       .animate-on-scroll.slide-left.visible{transform:translateX(0)}
       .animate-on-scroll.slide-right{transform:translateX(30px)}
       .animate-on-scroll.slide-right.visible{transform:translateX(0)}
-      .hero-photo{width:400px;height:400px;border-radius:24px;border:1px solid rgba(110,92,78,.2);overflow:hidden;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgba(110,92,78,.12),rgba(37,211,102,.08))}
+      .hero-photo{width:400px;height:400px;border-radius:24px;border:1px solid rgba(130,92,63,.2);overflow:hidden;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgba(130,92,63,.12),rgba(37,211,102,.08))}
       .hero-photo img{width:100%;height:100%;object-fit:cover}
       .about-photo{width:100%;max-width:460px;height:420px;border-radius:24px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#F3EADF,#FBF6F0)}
       .about-photo img{width:100%;height:100%;object-fit:cover}
@@ -70,11 +70,11 @@
       .hamburger.active span:nth-child(1){transform:rotate(45deg) translate(5px,6px)}
       .hamburger.active span:nth-child(2){opacity:0}
       .hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-6px)}
-      .mobile-menu{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(59,47,38,.98);backdrop-filter:blur(20px);z-index:1000;flex-direction:column;align-items:center;justify-content:center;gap:24px;opacity:0;transition:opacity .3s ease}
+      .mobile-menu{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(130,92,63,.98);backdrop-filter:blur(20px);z-index:1000;flex-direction:column;align-items:center;justify-content:center;gap:24px;opacity:0;transition:opacity .3s ease}
       .mobile-menu.active{display:flex;opacity:1}
       .mobile-menu a{color:#fff;font-size:20px;text-decoration:none;font-weight:500;transition:color .3s ease}
       .mobile-menu a:hover{color:#EAD9C6}
-      .nav-link{position:relative;color:#C4B3A1;text-decoration:none;font-size:14px;transition:color .3s ease}
+      .nav-link{position:relative;color:#F5EDE3;text-decoration:none;font-size:14px;transition:color .3s ease}
       .nav-link::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--primary);transition:width .3s ease}
       .nav-link:hover{color:#fff}
       .nav-link:hover::after{width:100%}
@@ -95,10 +95,10 @@
       .carousel-dot{width:10px;height:10px;border-radius:50%;background:#D8CBBB;border:none;cursor:pointer;transition:all .3s ease}
       .carousel-dot.active{background:var(--primary);width:28px;border-radius:5px}
       .slide-card{width:100%;aspect-ratio:16/10;display:flex;flex-direction:column;justify-content:center;padding:56px 64px;background:linear-gradient(135deg,#F9F2EC 0%,#F3EADF 55%,#EBDFD1 100%);position:relative;overflow:hidden}
-      .slide-card::before{content:'';position:absolute;top:-30%;right:-10%;width:400px;height:400px;background:radial-gradient(circle,rgba(110,92,78,.14) 0%,transparent 70%);border-radius:50%}
-      .slide-card .slide-index{position:relative;font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#8A7867;margin-bottom:16px}
+      .slide-card::before{content:'';position:absolute;top:-30%;right:-10%;width:400px;height:400px;background:radial-gradient(circle,rgba(130,92,63,.14) 0%,transparent 70%);border-radius:50%}
+      .slide-card .slide-index{position:relative;font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#825C3F;margin-bottom:16px}
       .slide-card h3{position:relative;font-family:'Playfair Display',serif;font-size:30px;line-height:1.25;color:#2D241C;margin-bottom:16px;max-width:640px}
-      .slide-card p{position:relative;color:#6B5B4E;font-size:16px;line-height:1.7;max-width:640px}
+      .slide-card p{position:relative;color:#825C3F;font-size:16px;line-height:1.7;max-width:640px}
       @media(max-width:768px){
         .carousel-btn{width:36px;height:36px;font-size:16px}
         .carousel-btn.prev{left:8px}
@@ -165,7 +165,7 @@
   </head>
   <body>
 
-    <nav style="position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(59,47,38,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.05)">
+    <nav style="position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(130,92,63,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.05)">
       <div style="max-width:1200px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between">
         <a href="#" class="font-heading" style="color:#fff;font-size:22px;text-decoration:none">Emeline Dias</a>
         <div class="nav-desktop" style="display:flex;align-items:center;gap:24px;flex-wrap:wrap">
@@ -202,12 +202,12 @@
     <section class="hero-bg" style="min-height:100vh;display:flex;align-items:center;padding:120px 24px 80px">
       <div class="hero-content-grid" style="max-width:1200px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1">
         <div class="animate-on-scroll slide-left">
-          <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(110,92,78,.1);border:1px solid rgba(110,92,78,.25);border-radius:100px;padding:8px 16px;margin-bottom:24px">
+          <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(130,92,63,.1);border:1px solid rgba(130,92,63,.25);border-radius:100px;padding:8px 16px;margin-bottom:24px">
             <span style="width:8px;height:8px;background:#25D366;border-radius:50%;display:inline-block"></span>
-            <span style="color:#6E5C4E;font-size:13px;font-weight:500">Psicologia do Emagrecimento · Atendimento online</span>
+            <span style="color:#825C3F;font-size:13px;font-weight:500">Psicologia do Emagrecimento · Atendimento online</span>
           </div>
           <h1 class="font-heading" style="color:#2D241C;font-size:48px;line-height:1.15;margin-bottom:20px">Cansada de emagrecer e voltar a engordar?</h1>
-          <p style="color:#6B5B4E;font-size:18px;line-height:1.7;margin-bottom:32px;max-width:520px">Eu te ajudo a sair do efeito sanfona, trabalhando os pensamentos, as emoções e os hábitos que hoje dificultam emagrecer e manter o peso.</p>
+          <p style="color:#825C3F;font-size:18px;line-height:1.7;margin-bottom:32px;max-width:520px">Eu te ajudo a sair do efeito sanfona, trabalhando os pensamentos, as emoções e os hábitos que hoje dificultam emagrecer e manter o peso.</p>
           <div style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:32px">
             <a href="https://wa.me/5567998026970?text=Ol%C3%A1%2C%20Emeline!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" class="whatsapp-btn" style="font-size:17px;padding:16px 32px">
               <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
@@ -215,9 +215,9 @@
             </a>
           </div>
           <div style="display:flex;gap:24px;flex-wrap:wrap">
-            <div style="display:flex;align-items:center;gap:8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span style="color:#5A4A3D;font-size:14px">CRP 14/05649</span></div>
-            <div style="display:flex;align-items:center;gap:8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span style="color:#5A4A3D;font-size:14px">Terapia Cognitivo-Comportamental</span></div>
-            <div style="display:flex;align-items:center;gap:8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span style="color:#5A4A3D;font-size:14px">Psicóloga desde 2012</span></div>
+            <div style="display:flex;align-items:center;gap:8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span style="color:#825C3F;font-size:14px">CRP 14/05649</span></div>
+            <div style="display:flex;align-items:center;gap:8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span style="color:#825C3F;font-size:14px">Terapia Cognitivo-Comportamental</span></div>
+            <div style="display:flex;align-items:center;gap:8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span style="color:#825C3F;font-size:14px">Psicóloga desde 2012</span></div>
           </div>
         </div>
         <div style="display:flex;justify-content:center" class="animate-on-scroll slide-right">
@@ -225,7 +225,7 @@
             <img src="images/clinica-emeline.jpg" alt="Emeline Dias - Psicóloga do Emagrecimento - Atendimento online" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
             <div class="hero-photo-fallback" style="display:none">
               <div style="width:120px;height:120px;background:linear-gradient(135deg,var(--primary),#E3D2BF);border-radius:50%;display:flex;align-items:center;justify-content:center"><svg width="60" height="60" viewBox="0 0 24 24" fill="#fff"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
-              <p style="color:#6B5B4E;font-size:14px;text-align:center;padding:0 20px">Sua foto profissional aqui</p>
+              <p style="color:#825C3F;font-size:14px;text-align:center;padding:0 20px">Sua foto profissional aqui</p>
             </div>
           </div>
         </div>
@@ -236,15 +236,15 @@
       <div class="stats-grid" style="max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
         <div class="stat-card animate-on-scroll" style="background:var(--dark-card);border-color:rgba(255,255,255,.1)">
           <div class="stat-number" style="color:#E3D2BF">Desde 2012</div>
-          <div class="stat-label" style="color:#C4B3A1">Atuando como psicóloga</div>
+          <div class="stat-label" style="color:#F5EDE3">Atuando como psicóloga</div>
         </div>
         <div class="stat-card animate-on-scroll" style="background:var(--dark-card);border-color:rgba(255,255,255,.1)">
           <div class="stat-number" style="color:#E3D2BF">TCC</div>
-          <div class="stat-label" style="color:#C4B3A1">Abordagem baseada em evidências</div>
+          <div class="stat-label" style="color:#F5EDE3">Abordagem baseada em evidências</div>
         </div>
         <div class="stat-card animate-on-scroll" style="background:var(--dark-card);border-color:rgba(255,255,255,.1)">
           <div class="stat-number" style="color:#E3D2BF">Online</div>
-          <div class="stat-label" style="color:#C4B3A1">Sessões por videochamada, de onde você estiver</div>
+          <div class="stat-label" style="color:#F5EDE3">Sessões por videochamada, de onde você estiver</div>
         </div>
       </div>
     </section>
@@ -264,7 +264,7 @@
             <div style="display:flex;align-items:flex-start;gap:16px;padding:16px;background:#FBF6F0;border-radius:12px"><div style="min-width:28px;height:28px;background:var(--primary);border-radius:8px;display:flex;align-items:center;justify-content:center;margin-top:2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><p style="font-size:16px;line-height:1.6;color:#2D241C">Você está emagrecendo, mas não consegue aproveitar, porque já está com medo de engordar tudo de novo.</p></div>
             <div style="display:flex;align-items:flex-start;gap:16px;padding:16px;background:#FBF6F0;border-radius:12px"><div style="min-width:28px;height:28px;background:var(--primary);border-radius:8px;display:flex;align-items:center;justify-content:center;margin-top:2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><p style="font-size:16px;line-height:1.6;color:#2D241C">Você sabe exatamente o que precisa fazer, já pagou nutricionista, academia e tratamento, e mesmo assim não consegue dar continuidade.</p></div>
           </div>
-          <div style="margin-top:32px;padding:24px;background:linear-gradient(135deg,rgba(110,92,78,.1),rgba(37,211,102,.05));border-radius:16px;text-align:center;border:1px solid rgba(110,92,78,.2)">
+          <div style="margin-top:32px;padding:24px;background:linear-gradient(135deg,rgba(130,92,63,.1),rgba(37,211,102,.05));border-radius:16px;text-align:center;border:1px solid rgba(130,92,63,.2)">
             <p style="font-size:17px;color:#2D241C;margin-bottom:20px"><strong>Se você se reconheceu em alguma dessas situações,</strong> isso já é motivo para procurar uma psicóloga. Dificuldade para emagrecer e manter o peso não é falta de vergonha na cara, e existem habilidades que você pode aprender para lidar com tudo isso de outra maneira.</p>
             <a href="https://wa.me/5567998026970?text=Ol%C3%A1%2C%20Emeline!%20Me%20reconheci%20nas%20situa%C3%A7%C3%B5es%20que%20li%20no%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" class="whatsapp-btn" style="font-size:17px;padding:16px 36px">
               <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
@@ -282,23 +282,23 @@
             <img src="images/emeline-sobre.jpg" alt="Emeline Dias - Psicóloga do Emagrecimento" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
             <div class="about-photo-fallback" style="display:none">
               <div style="width:120px;height:120px;background:linear-gradient(135deg,var(--primary),#E3D2BF);border-radius:50%;display:flex;align-items:center;justify-content:center"><svg width="60" height="60" viewBox="0 0 24 24" fill="#fff"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
-              <p style="color:#6E5C4E;font-size:14px;font-weight:500">[Sua Foto Profissional]</p>
+              <p style="color:#825C3F;font-size:14px;font-weight:500">[Sua Foto Profissional]</p>
             </div>
           </div>
         </div>
         <div class="animate-on-scroll slide-right">
           <span style="color:var(--primary);font-size:14px;font-weight:600;letter-spacing:2px;text-transform:uppercase">Quem é a Emeline</span>
           <h2 class="font-heading" style="font-size:36px;margin:12px 0 20px;line-height:1.2">Eu conheço esse cansaço como psicóloga e como mulher</h2>
-          <p style="color:#5C4F44;font-size:16px;line-height:1.8;margin-bottom:20px">Eu sou a Emeline Dias, psicóloga desde 2012, e trabalho com mulheres que querem emagrecer e manter o peso, mas estão cansadas de viver recomeçando.</p>
-          <p style="color:#5C4F44;font-size:16px;line-height:1.8;margin-bottom:20px">Eu sei que emagrecer e engordar cansa, porque eu mesma já passei por isso várias vezes, por anos. Vivi com a obesidade, fiz inúmeras dietas, fiz a cirurgia bariátrica e emagreci 44 kg. E continuo cuidando dos meus hábitos e da minha relação com a comida, porque esse cuidado não termina quando a gente emagrece.</p>
-          <p style="color:#5C4F44;font-size:16px;line-height:1.8;margin-bottom:20px">A minha história me ajuda a entender o que você sente, mas não é uma fórmula para você seguir. O que conduz o nosso trabalho é a Terapia Cognitivo-Comportamental, o estudo constante e, principalmente, a sua história e a vida que você tem hoje.</p>
-          <p style="color:#5C4F44;font-size:16px;line-height:1.8;margin-bottom:28px">Eu acredito muito que você pode desejar emagrecer, se sentir mais bonita e ter mais saúde sem precisar se maltratar enquanto trabalha para isso.</p>
+          <p style="color:#825C3F;font-size:16px;line-height:1.8;margin-bottom:20px">Eu sou a Emeline Dias, psicóloga desde 2012, e trabalho com mulheres que querem emagrecer e manter o peso, mas estão cansadas de viver recomeçando.</p>
+          <p style="color:#825C3F;font-size:16px;line-height:1.8;margin-bottom:20px">Eu sei que emagrecer e engordar cansa, porque eu mesma já passei por isso várias vezes, por anos. Vivi com a obesidade, fiz inúmeras dietas, fiz a cirurgia bariátrica e emagreci 44 kg. E continuo cuidando dos meus hábitos e da minha relação com a comida, porque esse cuidado não termina quando a gente emagrece.</p>
+          <p style="color:#825C3F;font-size:16px;line-height:1.8;margin-bottom:20px">A minha história me ajuda a entender o que você sente, mas não é uma fórmula para você seguir. O que conduz o nosso trabalho é a Terapia Cognitivo-Comportamental, o estudo constante e, principalmente, a sua história e a vida que você tem hoje.</p>
+          <p style="color:#825C3F;font-size:16px;line-height:1.8;margin-bottom:28px">Eu acredito muito que você pode desejar emagrecer, se sentir mais bonita e ter mais saúde sem precisar se maltratar enquanto trabalha para isso.</p>
           <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px">
-            <span style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:#FBF6F0;border-radius:100px;border:1px solid #EAE0D4;font-size:14px;font-weight:500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Psicologia pela Universidade Estadual de Maringá (UEM)</span>
-            <span style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:#FBF6F0;border-radius:100px;border:1px solid #EAE0D4;font-size:14px;font-weight:500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Especialização em Terapia Cognitivo-Comportamental</span>
-            <span style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:#FBF6F0;border-radius:100px;border:1px solid #EAE0D4;font-size:14px;font-weight:500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Formação em obesidade e emagrecimento</span>
-            <span style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:#FBF6F0;border-radius:100px;border:1px solid #EAE0D4;font-size:14px;font-weight:500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Formação em psicopatologia</span>
-            <span style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:#FBF6F0;border-radius:100px;border:1px solid #EAE0D4;font-size:14px;font-weight:500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>CRP 14/05649</span>
+            <span style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:#FBF6F0;border-radius:100px;border:1px solid #EAE0D4;font-size:14px;font-weight:500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Psicologia pela Universidade Estadual de Maringá (UEM)</span>
+            <span style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:#FBF6F0;border-radius:100px;border:1px solid #EAE0D4;font-size:14px;font-weight:500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Especialização em Terapia Cognitivo-Comportamental</span>
+            <span style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:#FBF6F0;border-radius:100px;border:1px solid #EAE0D4;font-size:14px;font-weight:500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Formação em obesidade e emagrecimento</span>
+            <span style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:#FBF6F0;border-radius:100px;border:1px solid #EAE0D4;font-size:14px;font-weight:500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Formação em psicopatologia</span>
+            <span style="display:inline-flex;align-items:center;gap:8px;padding:10px 16px;background:#FBF6F0;border-radius:100px;border:1px solid #EAE0D4;font-size:14px;font-weight:500"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>CRP 14/05649</span>
           </div>
           <a href="https://wa.me/5567998026970?text=Ol%C3%A1%2C%20Emeline!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" class="whatsapp-btn" style="text-decoration:none">
             <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
@@ -313,28 +313,28 @@
         <div style="text-align:center;margin-bottom:60px" class="animate-on-scroll">
           <span style="color:var(--primary);font-size:14px;font-weight:600;letter-spacing:2px;text-transform:uppercase">O que trabalhamos</span>
           <h2 class="font-heading" style="font-size:40px;margin-top:12px">O que podemos trabalhar juntas na terapia</h2>
-          <p style="color:#5C4F44;font-size:16px;margin-top:12px;max-width:700px;margin-left:auto;margin-right:auto">Você provavelmente já sabe muita coisa sobre emagrecimento. Na terapia, vamos entender o que dificulta colocar tudo isso em prática.</p>
+          <p style="color:#825C3F;font-size:16px;margin-top:12px;max-width:700px;margin-left:auto;margin-right:auto">Você provavelmente já sabe muita coisa sobre emagrecimento. Na terapia, vamos entender o que dificulta colocar tudo isso em prática.</p>
         </div>
         <div class="specialties-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px">
           <div class="card-hover specialty-card animate-on-scroll" style="background:#fff;border-radius:16px;padding:32px 24px;border:1px solid #EAE0D4">
-            <div style="width:56px;height:56px;background:rgba(110,92,78,.1);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+            <div style="width:56px;height:56px;background:rgba(130,92,63,.1);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
             <h3 style="font-size:18px;margin-bottom:12px;font-weight:600">Efeito sanfona e manutenção do peso</h3>
-            <p style="color:#5C4F44;font-size:14px;line-height:1.7">Entender o que acontece entre emagrecer e voltar a engordar, e desenvolver recursos para lidar com a manutenção e com o medo do reganho.</p>
+            <p style="color:#825C3F;font-size:14px;line-height:1.7">Entender o que acontece entre emagrecer e voltar a engordar, e desenvolver recursos para lidar com a manutenção e com o medo do reganho.</p>
           </div>
           <div class="card-hover specialty-card animate-on-scroll" style="background:#fff;border-radius:16px;padding:32px 24px;border:1px solid #EAE0D4">
-            <div style="width:56px;height:56px;background:rgba(110,92,78,.1);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 15s1.5-2 4-2 4 2 4 2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
+            <div style="width:56px;height:56px;background:rgba(130,92,63,.1);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 15s1.5-2 4-2 4 2 4 2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
             <h3 style="font-size:18px;margin-bottom:12px;font-weight:600">Comer pelas emoções</h3>
-            <p style="color:#5C4F44;font-size:14px;line-height:1.7">Reconhecer o que te leva a comer quando está cansada, ansiosa ou frustrada, e aprender outras maneiras de cuidar do que sente.</p>
+            <p style="color:#825C3F;font-size:14px;line-height:1.7">Reconhecer o que te leva a comer quando está cansada, ansiosa ou frustrada, e aprender outras maneiras de cuidar do que sente.</p>
           </div>
           <div class="card-hover specialty-card animate-on-scroll" style="background:#fff;border-radius:16px;padding:32px 24px;border:1px solid #EAE0D4">
-            <div style="width:56px;height:56px;background:rgba(110,92,78,.1);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <div style="width:56px;height:56px;background:rgba(130,92,63,.1);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
             <h3 style="font-size:18px;margin-bottom:12px;font-weight:600">Culpa e pensamento tudo ou nada</h3>
-            <p style="color:#5C4F44;font-size:14px;line-height:1.7">Conseguir comer algo fora do planejado e continuar se cuidando, sem compensar e sem chutar o balde.</p>
+            <p style="color:#825C3F;font-size:14px;line-height:1.7">Conseguir comer algo fora do planejado e continuar se cuidando, sem compensar e sem chutar o balde.</p>
           </div>
           <div class="card-hover specialty-card animate-on-scroll" style="background:#fff;border-radius:16px;padding:32px 24px;border:1px solid #EAE0D4">
-            <div style="width:56px;height:56px;background:rgba(110,92,78,.1);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+            <div style="width:56px;height:56px;background:rgba(130,92,63,.1);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
             <h3 style="font-size:18px;margin-bottom:12px;font-weight:600">Hábitos e constância</h3>
-            <p style="color:#5C4F44;font-size:14px;line-height:1.7">Construir hábitos que façam sentido na sua vida e aprender a retomar quando a semana não sai como você planejou.</p>
+            <p style="color:#825C3F;font-size:14px;line-height:1.7">Construir hábitos que façam sentido na sua vida e aprender a retomar quando a semana não sai como você planejou.</p>
           </div>
         </div>
         <div style="text-align:center;margin-top:48px" class="animate-on-scroll">
@@ -354,27 +354,27 @@
         </div>
         <div style="background:#fff;border-radius:20px;border:1px solid #EAE0D4;overflow:hidden" class="animate-on-scroll">
           <div style="display:grid;grid-template-columns:1fr 1fr;background:var(--dark)">
-            <div style="padding:18px 24px;color:#C4B3A1;font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase">Hoje</div>
-            <div style="padding:18px 24px;color:#D8C7B5;font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;border-left:1px solid rgba(255,255,255,.1)">O que buscamos</div>
+            <div style="padding:18px 24px;color:#F5EDE3;font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase">Hoje</div>
+            <div style="padding:18px 24px;color:#F5EDE3;font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;border-left:1px solid rgba(255,255,255,.1)">O que buscamos</div>
           </div>
           <div style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #EAE0D4">
-            <div style="padding:22px 24px;color:#5C4F44;font-size:15px;line-height:1.6">Comer um doce e achar que estragou tudo.</div>
+            <div style="padding:22px 24px;color:#825C3F;font-size:15px;line-height:1.6">Comer um doce e achar que estragou tudo.</div>
             <div style="padding:22px 24px;color:#2D241C;font-size:15px;line-height:1.6;border-left:1px solid #EAE0D4;background:rgba(37,211,102,.04)"><strong>Comer algo de que gosta e continuar se cuidando na próxima refeição.</strong></div>
           </div>
           <div style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #EAE0D4">
-            <div style="padding:22px 24px;color:#5C4F44;font-size:15px;line-height:1.6">Recorrer sempre à comida para relaxar.</div>
+            <div style="padding:22px 24px;color:#825C3F;font-size:15px;line-height:1.6">Recorrer sempre à comida para relaxar.</div>
             <div style="padding:22px 24px;color:#2D241C;font-size:15px;line-height:1.6;border-left:1px solid #EAE0D4;background:rgba(37,211,102,.04)"><strong>Ter outras maneiras de descansar depois de um dia difícil.</strong></div>
           </div>
           <div style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #EAE0D4">
-            <div style="padding:22px 24px;color:#5C4F44;font-size:15px;line-height:1.6">Escolher a roupa que mais esconde o corpo.</div>
+            <div style="padding:22px 24px;color:#825C3F;font-size:15px;line-height:1.6">Escolher a roupa que mais esconde o corpo.</div>
             <div style="padding:22px 24px;color:#2D241C;font-size:15px;line-height:1.6;border-left:1px solid #EAE0D4;background:rgba(37,211,102,.04)"><strong>Escolher uma roupa porque gostou dela.</strong></div>
           </div>
           <div style="display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #EAE0D4">
-            <div style="padding:22px 24px;color:#5C4F44;font-size:15px;line-height:1.6">Emagrecer e viver com medo de engordar.</div>
+            <div style="padding:22px 24px;color:#825C3F;font-size:15px;line-height:1.6">Emagrecer e viver com medo de engordar.</div>
             <div style="padding:22px 24px;color:#2D241C;font-size:15px;line-height:1.6;border-left:1px solid #EAE0D4;background:rgba(37,211,102,.04)"><strong>Aproveitar o que conquistou, com mais segurança para lidar com os dias difíceis.</strong></div>
           </div>
         </div>
-        <p style="color:#8A7867;font-size:14px;line-height:1.7;text-align:center;margin-top:24px" class="animate-on-scroll">Esses são objetivos do acompanhamento, e não garantias. O peso depende de muitos fatores, e o processo de cada mulher é diferente.</p>
+        <p style="color:#825C3F;font-size:14px;line-height:1.7;text-align:center;margin-top:24px" class="animate-on-scroll">Esses são objetivos do acompanhamento, e não garantias. O peso depende de muitos fatores, e o processo de cada mulher é diferente.</p>
       </div>
     </section>
 
@@ -388,17 +388,17 @@
           <div style="background:var(--dark-card);border-radius:16px;padding:32px;text-align:center;border:1px solid rgba(255,255,255,.05)" class="card-hover animate-on-scroll">
             <div class="step-number" style="margin:0 auto 20px">01</div>
             <h3 style="color:#fff;font-size:18px;margin-bottom:12px;font-weight:600">Você me manda uma mensagem</h3>
-            <p style="color:#C4B3A1;font-size:14px;line-height:1.7">Clique no botão, me conte brevemente o que está buscando e escolhemos juntas o melhor horário.</p>
+            <p style="color:#F5EDE3;font-size:14px;line-height:1.7">Clique no botão, me conte brevemente o que está buscando e escolhemos juntas o melhor horário.</p>
           </div>
           <div style="background:var(--dark-card);border-radius:16px;padding:32px;text-align:center;border:1px solid rgba(255,255,255,.05)" class="card-hover animate-on-scroll">
             <div class="step-number" style="margin:0 auto 20px">02</div>
             <h3 style="color:#fff;font-size:18px;margin-bottom:12px;font-weight:600">Conversamos por videochamada</h3>
-            <p style="color:#C4B3A1;font-size:14px;line-height:1.7">Quero conhecer a sua história, o que você já tentou, o que te ajudou e o que continua difícil.</p>
+            <p style="color:#F5EDE3;font-size:14px;line-height:1.7">Quero conhecer a sua história, o que você já tentou, o que te ajudou e o que continua difícil.</p>
           </div>
           <div style="background:var(--dark-card);border-radius:16px;padding:32px;text-align:center;border:1px solid rgba(255,255,255,.05)" class="card-hover animate-on-scroll">
             <div class="step-number" style="margin:0 auto 20px">03</div>
             <h3 style="color:#fff;font-size:18px;margin-bottom:12px;font-weight:600">Começamos o acompanhamento</h3>
-            <p style="color:#C4B3A1;font-size:14px;line-height:1.7">Definimos os objetivos da terapia e, a cada sessão, trabalhamos situações reais da sua semana.</p>
+            <p style="color:#F5EDE3;font-size:14px;line-height:1.7">Definimos os objetivos da terapia e, a cada sessão, trabalhamos situações reais da sua semana.</p>
           </div>
         </div>
       </div>
@@ -410,7 +410,7 @@
         <div style="text-align:center;margin-bottom:48px" class="animate-on-scroll">
           <span style="color:var(--primary);font-size:14px;font-weight:600;letter-spacing:2px;text-transform:uppercase">Processo Terapêutico</span>
           <h2 class="font-heading" style="font-size:40px;margin-top:12px">Como é o acompanhamento na prática</h2>
-          <p style="color:#5C4F44;font-size:16px;margin-top:12px;max-width:640px;margin-left:auto;margin-right:auto">Veja como trabalhamos aquilo que dificulta o seu emagrecimento e a manutenção do peso.</p>
+          <p style="color:#825C3F;font-size:16px;margin-top:12px;max-width:640px;margin-left:auto;margin-right:auto">Veja como trabalhamos aquilo que dificulta o seu emagrecimento e a manutenção do peso.</p>
         </div>
         <div class="carousel-wrapper animate-on-scroll">
           <div class="carousel-track" id="carouselTrack">
@@ -442,23 +442,23 @@
         <div style="text-align:center;margin-bottom:48px" class="animate-on-scroll">
           <span style="color:var(--primary);font-size:14px;font-weight:600;letter-spacing:2px;text-transform:uppercase">Compromisso ético</span>
           <h2 class="font-heading" style="font-size:40px;margin-top:12px">Um espaço seguro para falar sobre o que você sente</h2>
-          <p style="color:#5C4F44;font-size:16px;margin-top:12px;max-width:700px;margin-left:auto;margin-right:auto">O atendimento segue o Código de Ética Profissional do Psicólogo.</p>
+          <p style="color:#825C3F;font-size:16px;margin-top:12px;max-width:700px;margin-left:auto;margin-right:auto">O atendimento segue o Código de Ética Profissional do Psicólogo.</p>
         </div>
         <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
           <div class="card-hover animate-on-scroll" style="background:#fff;border-radius:16px;padding:32px;border:1px solid #EAE0D4;text-align:center">
-            <div style="width:64px;height:64px;background:rgba(110,92,78,.1);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div style="width:64px;height:64px;background:rgba(130,92,63,.1);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
             <h3 style="font-size:18px;margin-bottom:12px;font-weight:600">Sigilo</h3>
-            <p style="color:#5C4F44;font-size:14px;line-height:1.7">O que você compartilha em sessão é protegido pelo sigilo profissional.</p>
+            <p style="color:#825C3F;font-size:14px;line-height:1.7">O que você compartilha em sessão é protegido pelo sigilo profissional.</p>
           </div>
           <div class="card-hover animate-on-scroll" style="background:#fff;border-radius:16px;padding:32px;border:1px solid #EAE0D4;text-align:center">
-            <div style="width:64px;height:64px;background:rgba(110,92,78,.1);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+            <div style="width:64px;height:64px;background:rgba(130,92,63,.1);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
             <h3 style="font-size:18px;margin-bottom:12px;font-weight:600">Respeito</h3>
-            <p style="color:#5C4F44;font-size:14px;line-height:1.7">Você pode falar sobre o seu peso, o que come e o que sente sem ser julgada por isso.</p>
+            <p style="color:#825C3F;font-size:14px;line-height:1.7">Você pode falar sobre o seu peso, o que come e o que sente sem ser julgada por isso.</p>
           </div>
           <div class="card-hover animate-on-scroll" style="background:#fff;border-radius:16px;padding:32px;border:1px solid #EAE0D4;text-align:center">
-            <div style="width:64px;height:64px;background:rgba(110,92,78,.1);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <div style="width:64px;height:64px;background:rgba(130,92,63,.1);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
             <h3 style="font-size:18px;margin-bottom:12px;font-weight:600">Cuidado em conjunto</h3>
-            <p style="color:#5C4F44;font-size:14px;line-height:1.7">A terapia não substitui o acompanhamento médico e nutricional. Ela cuida das questões psicológicas que também fazem parte do tratamento.</p>
+            <p style="color:#825C3F;font-size:14px;line-height:1.7">A terapia não substitui o acompanhamento médico e nutricional. Ela cuida das questões psicológicas que também fazem parte do tratamento.</p>
           </div>
         </div>
       </div>
@@ -469,7 +469,7 @@
         <div style="text-align:center;margin-bottom:48px" class="animate-on-scroll">
           <span style="color:var(--primary);font-size:14px;font-weight:600;letter-spacing:2px;text-transform:uppercase">Siga no Instagram</span>
           <h2 class="font-heading" style="font-size:40px;margin-top:12px">Continue essa conversa comigo no Instagram</h2>
-          <p style="color:#5C4F44;font-size:16px;margin-top:12px;max-width:700px;margin-left:auto;margin-right:auto">Lá eu falo sobre efeito sanfona, relação com a comida, hábitos e também mostro um pouco da minha rotina, porque eu sou psicóloga, mas também sou humana.</p>
+          <p style="color:#825C3F;font-size:16px;margin-top:12px;max-width:700px;margin-left:auto;margin-right:auto">Lá eu falo sobre efeito sanfona, relação com a comida, hábitos e também mostro um pouco da minha rotina, porque eu sou psicóloga, mas também sou humana.</p>
         </div>
         <div class="instagram-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:40px">
           <a href="https://www.instagram.com/emelinediaspsi?igsi=aHF4dDZ1azF5Nnp3" target="_blank" class="instagram-card animate-on-scroll" style="background:linear-gradient(135deg,#833AB4,#FD1D1D,#F77737)">
@@ -561,20 +561,20 @@
       </div>
     </section>
 
-    <section class="cta-section" style="background:linear-gradient(135deg,#F9F2EC,#EFE4D8);padding:100px 24px;text-align:center;border-top:1px solid rgba(110,92,78,.12)">
+    <section class="cta-section" style="background:linear-gradient(135deg,#F9F2EC,#EFE4D8);padding:100px 24px;text-align:center;border-top:1px solid rgba(130,92,63,.12)">
       <div style="max-width:800px;margin:0 auto" class="animate-on-scroll">
         <h2 class="font-heading" style="color:#2D241C;font-size:44px;margin-bottom:20px">Chega de recomeçar. Vamos começar juntas?</h2>
-        <p style="color:#6B5B4E;font-size:18px;line-height:1.7;margin-bottom:40px">Emagrecer e voltar a engordar cansa — e você não precisa atravessar isso sozinha. Me mande uma mensagem, conte um pouco do que está vivendo e, juntas, vamos entender o que tem travado o seu caminho. O próximo capítulo pode começar hoje. 🍃</p>
+        <p style="color:#825C3F;font-size:18px;line-height:1.7;margin-bottom:40px">Emagrecer e voltar a engordar cansa — e você não precisa atravessar isso sozinha. Me mande uma mensagem, conte um pouco do que está vivendo e, juntas, vamos entender o que tem travado o seu caminho. O próximo capítulo pode começar hoje. 🍃</p>
         <a href="https://wa.me/5567998026970?text=Ol%C3%A1%2C%20Emeline!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" style="display:inline-flex;align-items:center;gap:12px;background:#fff;color:var(--primary);padding:18px 40px;border-radius:12px;text-decoration:none;font-size:18px;font-weight:700;transition:all .3s ease;box-shadow:0 4px 20px rgba(0,0,0,.15)">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
           Quero agendar minha sessão
         </a>
         <div style="margin-top:24px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap">
-          <span style="color:#6B5B4E;font-size:14px">&#10003; Sigilo profissional</span>
-          <span style="color:#6B5B4E;font-size:14px">&#10003; Atendimento online</span>
-          <span style="color:#6B5B4E;font-size:14px">&#10003; CRP 14/05649</span>
+          <span style="color:#825C3F;font-size:14px">&#10003; Sigilo profissional</span>
+          <span style="color:#825C3F;font-size:14px">&#10003; Atendimento online</span>
+          <span style="color:#825C3F;font-size:14px">&#10003; CRP 14/05649</span>
         </div>
-        <p style="color:#8A7867;font-size:14px;margin-top:20px;font-style:italic">Com carinho, Emeline Fabrícia Días — Psicóloga · CRP 14/05649</p>
+        <p style="color:#825C3F;font-size:14px;margin-top:20px;font-style:italic">Com carinho, Emeline Fabrícia Días — Psicóloga · CRP 14/05649</p>
       </div>
     </section>
 
@@ -583,7 +583,7 @@
         <div style="text-align:center;margin-bottom:48px" class="animate-on-scroll">
           <span style="color:var(--primary);font-size:14px;font-weight:600;letter-spacing:2px;text-transform:uppercase">Contato</span>
           <h2 class="font-heading" style="color:#fff;font-size:36px;margin-top:12px">O primeiro passo é uma mensagem</h2>
-          <p style="color:#C4B3A1;font-size:16px;line-height:1.7;max-width:640px;margin:14px auto 0">Não precisa chegar pronta, nem saber exatamente o que dizer. É só mandar uma mensagem — quem responde é eu, a Emeline Fabrícia Días, psicóloga com CRP 14/05649. Juntas, damos o primeiro passo.</p>
+          <p style="color:#F5EDE3;font-size:16px;line-height:1.7;max-width:640px;margin:14px auto 0">Não precisa chegar pronta, nem saber exatamente o que dizer. É só mandar uma mensagem — quem responde é eu, a Emeline Fabrícia Días, psicóloga com CRP 14/05649. Juntas, damos o primeiro passo.</p>
         </div>
         <div class="contact-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
           <a href="https://wa.me/5567998026970?text=Ol%C3%A1%2C%20Emeline!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" style="text-decoration:none">
@@ -591,7 +591,7 @@
               <div style="width:64px;height:64px;background:rgba(37,211,102,.15);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px"><svg width="32" height="32" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
               <h3 style="color:#fff;font-size:18px;margin-bottom:8px;font-weight:600">WhatsApp</h3>
               <p style="color:#25D366;font-size:16px;font-weight:500">(67) 99802-6970</p>
-              <p style="color:#C4B3A1;font-size:13px;margin-top:8px">Respondo pessoalmente</p>
+              <p style="color:#F5EDE3;font-size:13px;margin-top:8px">Respondo pessoalmente</p>
             </div>
           </a>
           <a href="https://www.instagram.com/emelinediaspsi?igsi=aHF4dDZ1azF5Nnp3" target="_blank" style="text-decoration:none">
@@ -599,34 +599,34 @@
               <div style="width:64px;height:64px;background:linear-gradient(135deg,rgba(131,58,180,.15),rgba(253,29,29,.15));border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div>
               <h3 style="color:#fff;font-size:18px;margin-bottom:8px;font-weight:600">Instagram</h3>
               <p style="color:#E1306C;font-size:16px;font-weight:500">@emelinediaspsi</p>
-              <p style="color:#C4B3A1;font-size:13px;margin-top:8px">Siga para conteúdos</p>
+              <p style="color:#F5EDE3;font-size:13px;margin-top:8px">Siga para conteúdos</p>
             </div>
           </a>
           <a href="mailto:emelinediaspsico@gmail.com" style="text-decoration:none">
             <div class="card-hover contact-card animate-on-scroll" style="padding:32px 24px">
-              <div style="width:64px;height:64px;background:rgba(110,92,78,.15);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+              <div style="width:64px;height:64px;background:rgba(130,92,63,.15);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
               <h3 style="color:#fff;font-size:18px;margin-bottom:8px;font-weight:600">E-mail</h3>
               <p style="color:#E3D2BF;font-size:15px;font-weight:500">emelinediaspsico@gmail.com</p>
-              <p style="color:#C4B3A1;font-size:13px;margin-top:8px">Envie uma mensagem</p>
+              <p style="color:#F5EDE3;font-size:13px;margin-top:8px">Envie uma mensagem</p>
             </div>
           </a>
         </div>
       </div>
     </section>
 
-    <footer style="background:#33281F;padding:40px 24px;border-top:1px solid rgba(255,255,255,.05)">
+    <footer style="background:#664831;padding:40px 24px;border-top:1px solid rgba(255,255,255,.05)">
       <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px">
         <div>
           <p class="font-heading" style="color:#fff;font-size:20px">Emeline Fabrícia Días | Psicóloga</p>
-          <p style="color:#C4B3A1;font-size:13px;margin-top:4px">CRP 14/05649 · Psicologia do Emagrecimento. Atendimento online para mulheres.</p>
-          <p style="color:#A89685;font-size:12px;margin-top:4px">CNPJ 56.129.688/0001-69</p>
+          <p style="color:#F5EDE3;font-size:13px;margin-top:4px">CRP 14/05649 · Psicologia do Emagrecimento. Atendimento online para mulheres.</p>
+          <p style="color:#E0D2C2;font-size:12px;margin-top:4px">CNPJ 56.129.688/0001-69</p>
         </div>
         <div style="display:flex;gap:12px">
           <a href="https://wa.me/5567998026970" target="_blank" class="social-icon" style="background:rgba(37,211,102,.15)"><svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
           <a href="https://www.instagram.com/emelinediaspsi?igsi=aHF4dDZ1azF5Nnp3" target="_blank" class="social-icon" style="background:rgba(225,48,108,.15)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-          <a href="mailto:emelinediaspsico@gmail.com" class="social-icon" style="background:rgba(110,92,78,.15)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6E5C4E" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+          <a href="mailto:emelinediaspsico@gmail.com" class="social-icon" style="background:rgba(130,92,63,.15)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#825C3F" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
         </div>
-        <p style="color:#9C8B79;font-size:12px">CRP 14/05649 · CNPJ 56.129.688/0001-69 | &copy; 2026 Emeline Fabrícia Días. Todos os direitos reservados.</p>
+        <p style="color:#E8DCCD;font-size:12px">CRP 14/05649 · CNPJ 56.129.688/0001-69 | &copy; 2026 Emeline Fabrícia Días. Todos os direitos reservados.</p>
       </div>
     </footer>
 
